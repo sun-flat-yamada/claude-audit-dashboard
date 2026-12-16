@@ -89,7 +89,7 @@
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "rimraf": "^6.1.4",
-    "tsx": "^4.19.0",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "@types/node": "^26.6.6"
   },
