@@ -38,6 +38,12 @@ updates:
           - '@types/*'
         exclude-patterns:
           - '@types/react*'
+      other-minor-patch:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
 
   - package-ecosystem: 'github-actions'
     # Workflows plus the local composite action used by every workflow.
